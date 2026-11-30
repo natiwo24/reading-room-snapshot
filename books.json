@@ -1,0 +1,989 @@
+{
+  "publishedOn": "2026-11-30",
+  "books": [
+    {
+      "title": "Red at the Bone",
+      "author": "Jacqueline Woodson",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Brown Girl Dreaming",
+      "author": "Jacqueline Woodson",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Becoming",
+      "author": "Michelle Obama",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Everything Store: Jeff Bezos and the Age of Amazon",
+      "author": "Brad Stone",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Pachinko",
+      "author": "Min Jin Lee",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Set Boundaries, Find Peace: A Guide to Reclaiming Yourself",
+      "author": "Nedra Glover Tawwab",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Nickel Boys",
+      "author": "Colson Whitehead",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Poppy War (The Poppy War, #1)",
+      "author": "R.F. Kuang",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Solito",
+      "author": "Javier Zamora",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Between the World and Me",
+      "author": "Ta-Nehisi Coates",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Shit, Actually: The Definitive, 100% Objective Guide to Modern Cinema",
+      "author": "Lindy West",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Coaching Habit: Say Less, Ask More & Change the Way You Lead Forever",
+      "author": "Michael Bungay Stanier",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Demon Copperhead",
+      "author": "Barbara Kingsolver",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Clap When You Land",
+      "author": "Elizabeth Acevedo",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Educated",
+      "author": "Tara Westover",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Kin",
+      "author": "Tayari Jones",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Together: Why Social Connection Holds the Key to Better Health, Higher Performance, and Greater Happiness",
+      "author": "Vivek H. Murthy",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Joy on Demand: The Art of Discovering the Happiness Within",
+      "author": "Chade-Meng Tan",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Heaven & Earth Grocery Store",
+      "author": "James   McBride",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "People We Meet on Vacation",
+      "author": "Emily  Henry",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Minor Feelings: An Asian American Reckoning",
+      "author": "Cathy Park Hong",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Extreme Ownership: How U.S. Navy SEALs Lead and Win",
+      "author": "Jocko Willink",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Range: Why Generalists Triumph in a Specialized World",
+      "author": "David   Epstein",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Verity",
+      "author": "Colleen Hoover",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "This Poison Heart (The Poison Heart, #1)",
+      "author": "Kalynn  Bayron",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "In Five Years",
+      "author": "Rebecca Serle",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Add More ~ing to Your Life: A Hip Guide to Happiness",
+      "author": "Gabrielle Bernstein",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "American Hagwon",
+      "author": "Min Jin Lee",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Parking Lot Attendant",
+      "author": "Nafkote Tamirat",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Undelivered: The Never-Heard Speeches That Would Have Rewritten History",
+      "author": "Jeff Nussbaum",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter",
+      "author": "Michael D. Watkins",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "My Absolute Darling",
+      "author": "Gabriel Tallent",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Sophia of Silicon Valley",
+      "author": "Anna Yen",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Why Not Me?",
+      "author": "Mindy Kaling",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "No Filter: The Inside Story of Instagram",
+      "author": "Sarah Frier",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Red Notice: A True Story of High Finance, Murder, and One Man's Fight for Justice",
+      "author": "Bill Browder",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Maybe You Should Talk to Someone",
+      "author": "Lori Gottlieb",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers―Straight Talk on the Challenges of Entrepreneurship",
+      "author": "Ben Horowitz",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Just Mercy",
+      "author": "Bryan Stevenson",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "HBR's 10 Must Reads on Building a Great Culture (with bonus article \"How to Build a Culture of Originality\" by Adam Grant)",
+      "author": "Harvard Business Review",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Sing, Unburied, Sing",
+      "author": "Jesmyn Ward",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Red Clocks",
+      "author": "Leni Zumas",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Sharp Objects",
+      "author": "Gillian Flynn",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Ride of a Lifetime: Lessons Learned from 15 Years as CEO of the Walt Disney Company",
+      "author": "Robert Iger",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Killers of the Flower Moon: The Osage Murders and the Birth of the FBI",
+      "author": "David Grann",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Road to Tender Hearts",
+      "author": "Annie  Hartnett",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Red Rising (Red Rising Saga, #1)",
+      "author": "Pierce Brown",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Whisper Network",
+      "author": "Chandler Baker",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "A Little Life",
+      "author": "Hanya Yanagihara",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Modern Romance",
+      "author": "Aziz Ansari",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Fourth Wing (The Empyrean, #1)",
+      "author": "Rebecca Yarros",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Names",
+      "author": "Florence Knapp",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Legendborn (The Legendborn Cycle, #1)",
+      "author": "Tracy Deonn",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Open Book",
+      "author": "Jessica Simpson",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Final Revival of Opal & Nev",
+      "author": "Dawnie Walton",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Give and Take: A Revolutionary Approach to Success",
+      "author": "Adam  Grant",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Such a Fun Age",
+      "author": "Kiley Reid",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "No Rules Rules: Netflix and the Culture of Reinvention",
+      "author": "Reed Hastings",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "The Art of Authenticity: Tools to Become an Authentic Leader and Your Best Self",
+      "author": "Karissa Thacker",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Big Magic: Creative Living Beyond Fear",
+      "author": "Elizabeth Gilbert",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Story of the Lost Child (Neapolitan Novels, #4)",
+      "author": "Elena Ferrante",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "You Think It, I'll Say It",
+      "author": "Curtis Sittenfeld",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Other Woman",
+      "author": "Sandie Jones",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Exit West",
+      "author": "Mohsin Hamid",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Poet X",
+      "author": "Elizabeth Acevedo",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Great Alone",
+      "author": "Kristin Hannah",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Tomorrow, and Tomorrow, and Tomorrow",
+      "author": "Gabrielle Zevin",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Principles: Life and Work",
+      "author": "Ray Dalio",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "The Nightingale",
+      "author": "Kristin Hannah",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Crying in H Mart",
+      "author": "Michelle Zauner",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Crooked Kingdom (Six of Crows, #2)",
+      "author": "Leigh Bardugo",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "21 Lessons for the 21st Century",
+      "author": "Yuval Noah Harari",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Life Worth Living: A Guide to What Matters Most",
+      "author": "Miroslav Volf",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Incendiaries",
+      "author": "R.O. Kwon",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Lead from the Future: How to Turn Visionary Thinking Into Breakthrough Growth",
+      "author": "Mark W. Johnson",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Black Leopard, Red Wolf (The Dark Star Trilogy, #1)",
+      "author": "Marlon James",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Judgment Detox Journal: A Guided Exploration to Release the Beliefs That Hold you Back From Living a Better Life",
+      "author": "Gabrielle Bernstein",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Little Fires Everywhere",
+      "author": "Celeste Ng",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Universe Has Your Back: Transform Fear to Faith",
+      "author": "Gabrielle Bernstein",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Throne of Glass (Throne of Glass, #1)",
+      "author": "Sarah J. Maas",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "A Gentleman in Moscow",
+      "author": "Amor Towles",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Billionaire Wilderness: The Ultra-Wealthy and the Remaking of the American West",
+      "author": "Justin  Farrell",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Bringing Up Bébé: One American Mother Discovers the Wisdom of French Parenting",
+      "author": "Pamela Druckerman",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Happiest Baby on the Block: The New Way to Calm Crying and Help Your Newborn Baby Sleep Longer",
+      "author": "Harvey Karp",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Judgment Detox: Release the Beliefs That Hold You Back from Living A Better Life",
+      "author": "Gabrielle Bernstein",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Wolf Hall (Thomas Cromwell, #1)",
+      "author": "Hilary Mantel",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "The Other Black Girl",
+      "author": "Zakiya Dalila Harris",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Eleven Rings: The Soul of Success",
+      "author": "Phil Jackson",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Babel",
+      "author": "R.F. Kuang",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "A Court of Thorns and Roses (A Court of Thorns and Roses, #1)",
+      "author": "Sarah J. Maas",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Crazy Rich Asians (Crazy Rich Asians, #1)",
+      "author": "Kevin Kwan",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "It Ends with Us (It Ends with Us, #1)",
+      "author": "Colleen Hoover",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Eligible",
+      "author": "Curtis Sittenfeld",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Queenie",
+      "author": "Candice Carty-Williams",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Movies (And Other Things)",
+      "author": "Shea Serrano",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "We Are All the Same in the Dark",
+      "author": "Julia Heaberlin",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Meaning of Mariah Carey",
+      "author": "Mariah Carey",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Rich People Problems (Crazy Rich Asians, #3)",
+      "author": "Kevin Kwan",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Bluefishing: The Art of Making Things Happen",
+      "author": "Steve Sims",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "American Royals (American Royals, #1)",
+      "author": "Katharine McGee",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Seven Brief Lessons on Physics",
+      "author": "Carlo Rovelli",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "I'm Glad My Mom Died",
+      "author": "Jennette McCurdy",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Advice Trap: Be Humble, Stay Curious & Change the Way You Lead Forever",
+      "author": "Michael Bungay Stanier",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Revisioners",
+      "author": "Margaret Wilkerson Sexton",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "How We Fight For Our Lives",
+      "author": "Saeed Jones",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Wait Till Next Year",
+      "author": "Doris Kearns Goodwin",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Scythe (Arc of a Scythe, #1)",
+      "author": "Neal Shusterman",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Paris Apartment",
+      "author": "Lucy Foley",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Girl on the Train",
+      "author": "Paula Hawkins",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Color of Law: A Forgotten History of How Our Government Segregated America",
+      "author": "Richard Rothstein",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Joyful: The Surprising Power of Ordinary Things to Create Extraordinary Happiness",
+      "author": "Ingrid Fetell Lee",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Humankind: Changing the World One Small Act At a Time",
+      "author": "Brad Aronson",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Four Winds",
+      "author": "Kristin Hannah",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Brand Thinking and Other Noble Pursuits",
+      "author": "Debbie Millman",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "An American Marriage",
+      "author": "Tayari Jones",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Love Songs of W.E.B. Du Bois",
+      "author": "Honorée Fanonne Jeffers",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Cribsheet: A Data-Driven Guide to Better, More Relaxed Parenting, from Birth to Preschool",
+      "author": "Emily Oster",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "101 Essays That Will Change The Way You Think",
+      "author": "Brianna Wiest",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "My Year of Rest and Relaxation",
+      "author": "Ottessa Moshfegh",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Hello Beautiful",
+      "author": "Ann Napolitano",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "There There",
+      "author": "Tommy Orange",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "One Day in December",
+      "author": "Josie Silver",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Siddhartha (A New Directions Paperback)",
+      "author": "Hermann Hesse",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "We Are Never Meeting in Real Life.",
+      "author": "Samantha Irby",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Theft",
+      "author": "Abdulrazak Gurnah",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+      "author": "John Carreyrou",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Wife Between Us",
+      "author": "Greer Hendricks",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "When Breath Becomes Air",
+      "author": "Paul Kalanithi",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Wedding Date (The Wedding Date, #1)",
+      "author": "Jasmine Guillory",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "My (Underground) American Dream: My True Story as an Undocumented Immigrant Who Became a Wall Street Executive",
+      "author": "Julissa  Arce",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "High Output Management",
+      "author": "Andrew S. Grove",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Invisible Life of Addie LaRue",
+      "author": "V.E. Schwab",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Essentialism: The Disciplined Pursuit of Less",
+      "author": "Greg McKeown",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Serpent & Dove (Serpent & Dove, #1)",
+      "author": "Shelby Mahurin",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Thunderhead (Arc of a Scythe, #2)",
+      "author": "Neal Shusterman",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Happy Place",
+      "author": "Emily  Henry",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Women & Power: A Manifesto",
+      "author": "Mary Beard",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "This Is How It Always Is",
+      "author": "Laurie Frankel",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "The Underground Railroad",
+      "author": "Colson Whitehead",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Normal People",
+      "author": "Sally Rooney",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Priory of the Orange Tree (The Roots of Chaos, #1)",
+      "author": "Samantha Shannon",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "The Everlasting",
+      "author": "Alix E. Harrow",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Almost Sisters",
+      "author": "Joshilyn Jackson",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Four Treasures of the Sky",
+      "author": "Jenny Tinghui Zhang",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Lost Apothecary",
+      "author": "Sarah Penner",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Hood Feminism: Notes from the Women That a Movement Forgot",
+      "author": "Mikki Kendall",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The House in the Cerulean Sea (Cerulean Chronicles, #1)",
+      "author": "T.J. Klune",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Glass Hotel",
+      "author": "Emily St. John Mandel",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Those Who Leave and Those Who Stay (Neapolitan Novels, #3)",
+      "author": "Elena Ferrante",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Rebel Talent: Why It Pays to Break the Rules at Work and in Life",
+      "author": "Francesca Gino",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Four Agreements: A Practical Guide to Personal Freedom",
+      "author": "Miguel Ruiz",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Covenant of Water",
+      "author": "Abraham   Verghese",
+      "genre": "Uncategorized",
+      "shelf": "Currently reading"
+    },
+    {
+      "title": "Six of Crows (Six of Crows, #1)",
+      "author": "Leigh Bardugo",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "The Vanishing Half",
+      "author": "Brit Bennett",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Seven Husbands of Evelyn Hugo",
+      "author": "Taylor Jenkins Reid",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "The Seven Moons of Maali Almeida",
+      "author": "Shehan Karunatilaka",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Katabasis",
+      "author": "R.F. Kuang",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Year of Yes",
+      "author": "Shonda Rhimes",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Love, InshAllah: The Secret Love Lives of American Muslim Women",
+      "author": "Nura Maznavi",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "Red Queen (Red Queen, #1)",
+      "author": "Victoria Aveyard",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "A Man Called Ove",
+      "author": "Fredrik Backman",
+      "genre": "Uncategorized",
+      "shelf": "Want to read"
+    },
+    {
+      "title": "China Rich Girlfriend (Crazy Rich Asians, #2)",
+      "author": "Kevin Kwan",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    },
+    {
+      "title": "Circe",
+      "author": "Madeline Miller",
+      "genre": "Uncategorized",
+      "shelf": "Read"
+    }
+  ]
+}

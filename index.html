@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A little reading-room snapshot: shelves, collected authors, and stories still waiting.">
+  <meta name="theme-color" content="#f5f0e5">
+  <title>The Reading Room — a public library snapshot</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f0e5;
+      --paper-light: #fffdf7;
+      --ink: #292a23;
+      --muted: #6a6b60;
+      --rule: #cec6b4;
+      --red: #943d4c;
+      --green: #476d5c;
+      --ochre: #a07a3f;
+      --blue: #596e85;
+      --serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      --sans: "Segoe UI", Aptos, Calibri, sans-serif;
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #272722;
+        --paper-light: #33332d;
+        --ink: #f3eddf;
+        --muted: #c1bba9;
+        --rule: #5b584e;
+        --red: #d48b91;
+        --green: #9dc2ab;
+        --ochre: #d5b571;
+        --blue: #a3b8d2;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--paper); }
+    button, input, select { font: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--ochre); outline-offset: 3px;
+    }
+    .page { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; border-block: 1px solid var(--ink); }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: .18em; }
+    .brand-mark { width: 18px; height: 24px; border-inline: 3px solid var(--red); position: relative; }
+    .brand-mark::after { content: ""; position: absolute; inset: 3px 5px; border-inline: 1px solid var(--ochre); }
+    .privacy { color: var(--muted); font: 11px/1.5 Consolas, monospace; letter-spacing: .08em; text-align: right; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 24px; padding: 54px 0 34px; }
+    .eyebrow { color: var(--muted); font: 11px/1.5 Consolas, monospace; letter-spacing: .15em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 12px; font: 400 clamp(38px, 6vw, 66px)/1.03 var(--serif); letter-spacing: -.035em; }
+    h1 em { color: var(--red); font-weight: 400; }
+    .intro { max-width: 580px; color: var(--muted); font: 17px/1.55 var(--serif); }
+    .snapshot-date { align-self: end; color: var(--muted); font: 12px/1.5 Consolas, monospace; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .stat { min-height: 116px; padding: 18px 20px; border: 1px solid var(--rule); background: var(--paper-light); }
+    .stat-label { color: var(--muted); font: 12px/1.4 Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .stat-value { display: block; margin-top: 13px; font: 40px/1 var(--serif); }
+    .stat-note { margin: 6px 0 0; color: var(--muted); font-size: 12px; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin: 42px 0 16px; }
+    h2 { margin: 0; font: 400 30px/1.15 var(--serif); }
+    .section-note { margin: 0; color: var(--muted); font-size: 12px; text-align: right; }
+    .visual-grid { display: grid; grid-template-columns: .9fr 1.4fr; gap: 16px; }
+    .panel { min-width: 0; border: 1px solid var(--rule); background: var(--paper-light); padding: 22px; }
+    .panel h3 { margin-bottom: 5px; font: 400 21px/1.2 var(--serif); }
+    .panel-subtitle { margin-bottom: 22px; color: var(--muted); font-size: 12px; }
+    .shelf-list { display: grid; gap: 18px; }
+    .shelf-head { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 7px; font-size: 13px; }
+    .shelf-count { color: var(--muted); font-family: Consolas, monospace; }
+    .track { height: 11px; background: var(--paper); border: 1px solid var(--rule); }
+    .fill { height: 100%; background: var(--red); min-width: 2px; }
+    .fill.reading { background: var(--ochre); }
+    .fill.read { background: var(--green); }
+    .author-list, .genre-list { display: grid; gap: 11px; }
+    .author-row { display: grid; grid-template-columns: minmax(115px, 1fr) minmax(100px, 2fr) 24px; align-items: center; gap: 10px; }
+    .author-name { overflow: hidden; color: var(--ink); font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+    .stack { display: flex; height: 12px; background: var(--paper); }
+    .stack > span { min-width: 1px; }
+    .stack .to-read { background: var(--red); }
+    .stack .currently-reading { background: var(--ochre); }
+    .stack .read { background: var(--green); }
+    .author-total { color: var(--muted); font: 12px Consolas, monospace; text-align: right; }
+    .legend { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 18px; color: var(--muted); font-size: 11px; }
+    .legend span { display: flex; align-items: center; gap: 6px; }
+    .swatch { width: 9px; height: 9px; background: var(--red); }
+    .swatch.reading { background: var(--ochre); }
+    .swatch.read { background: var(--green); }
+    .interest { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+    .empty-note { margin: 10px 0 0; padding: 18px; border-inline-start: 3px solid var(--ochre); background: var(--paper); color: var(--muted); font: 15px/1.55 var(--serif); }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 42px 0 16px; padding: 16px 0; border-block: 1px solid var(--rule); }
+    .toolbar input, .toolbar select { min-height: 40px; padding: 8px 11px; border: 1px solid var(--rule); border-radius: 0; background: var(--paper-light); color: var(--ink); }
+    .toolbar input { flex: 1 1 240px; }
+    .toolbar select { flex: 0 1 190px; }
+    .result-count { margin-left: auto; color: var(--muted); font: 12px Consolas, monospace; }
+    .book-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .book { min-width: 0; display: flex; flex-direction: column; min-height: 175px; padding: 15px; border: 1px solid var(--rule); border-top: 3px solid var(--red); background: var(--paper-light); }
+    .book:nth-child(4n + 2) { border-top-color: var(--ochre); }
+    .book:nth-child(4n + 3) { border-top-color: var(--green); }
+    .book:nth-child(4n + 4) { border-top-color: var(--blue); }
+    .book-shelf { color: var(--muted); font: 10px/1.4 Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .book h3 { margin: 20px 0 7px; font: 400 20px/1.15 var(--serif); overflow-wrap: anywhere; }
+    .book-author { margin: 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+    .book-genre { margin-top: auto; padding-top: 16px; color: var(--muted); font: 10px Consolas, monospace; }
+    .empty-state { grid-column: 1 / -1; padding: 40px 20px; border: 1px dashed var(--rule); color: var(--muted); text-align: center; }
+    .footer { margin-top: 44px; padding: 18px 0 32px; border-top: 1px solid var(--ink); color: var(--muted); font: 11px/1.6 Consolas, monospace; }
+    .footer strong { color: var(--ink); }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 38px; }
+      .snapshot-date { justify-self: start; }
+      .visual-grid, .interest { grid-template-columns: 1fr; }
+      .book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .page { width: min(100% - 28px, 1120px); }
+      .privacy { max-width: 150px; }
+      .stats { gap: 7px; }
+      .stat { min-height: 94px; padding: 12px 10px; }
+      .stat-label { font-size: 10px; }
+      .stat-value { font-size: 32px; }
+      .stat-note { font-size: 10px; }
+      .panel { padding: 17px; }
+      .author-row { grid-template-columns: minmax(90px, 1fr) minmax(55px, 1.4fr) 20px; gap: 7px; }
+      .book-grid { gap: 8px; }
+      .book { min-height: 160px; padding: 11px; }
+      .book h3 { font-size: 17px; }
+      .result-count { flex-basis: 100%; margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span>THE READING ROOM</span></div>
+      <span class="privacy">A PERSONAL LIBRARY<br>SHARED BY ITS OWNER</span>
+    </header>
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">A PRIVATE COLLECTION / A LIFETIME OF STORIES</p>
+        <h1 id="page-title">A little <em>reading room.</em></h1>
+        <p class="intro">Books already loved, the ones holding my attention, and the stories still waiting on the shelf.</p>
+      </div>
+      <p class="snapshot-date" id="snapshot-date" aria-live="polite">Loading snapshot…</p>
+    </section>
+    <section class="stats" aria-label="Collection highlights" id="stats"></section>
+    <section aria-labelledby="shelves-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE CATALOG, AT A GLANCE</p><h2 id="shelves-heading">Three shelves, one collection.</h2></div>
+        <p class="section-note" id="total-note"></p>
+      </div>
+      <div class="visual-grid">
+        <article class="panel">
+          <h3>Where the stories are</h3><p class="panel-subtitle">Books by reading shelf</p>
+          <div class="shelf-list" id="shelf-chart"></div>
+        </article>
+        <article class="panel">
+          <h3>The authors I return to</h3><p class="panel-subtitle">Most-collected authors / color shows reading shelf</p>
+          <div class="author-list" id="author-chart"></div>
+          <div class="legend" aria-label="Chart legend">
+            <span><i class="swatch"></i>Want to read</span>
+            <span><i class="swatch reading"></i>Currently reading</span>
+            <span><i class="swatch read"></i>Read</span>
+          </div>
+        </article>
+      </div>
+      <div class="interest" id="interests"></div>
+    </section>
+    <section aria-labelledby="books-heading">
+      <div class="toolbar">
+        <label class="sr-only" for="search">Search titles and authors</label>
+        <input id="search" type="search" placeholder="Find a title or author…" autocomplete="off">
+        <label class="sr-only" for="shelf-filter">Filter by shelf</label>
+        <select id="shelf-filter">
+          <option value="all">Every shelf</option>
+          <option value="Want to read">Want to read</option>
+          <option value="Currently reading">Currently reading</option>
+          <option value="Read">Read</option>
+        </select>
+        <span class="result-count" id="result-count" aria-live="polite"></span>
+      </div>
+      <div class="section-heading" style="margin-top:24px">
+        <div><p class="eyebrow">OPEN THE CARD CATALOG</p><h2 id="books-heading">Every book has a place.</h2></div>
+      </div>
+      <div class="book-grid" id="book-grid" aria-live="polite"></div>
+    </section>
+    <footer class="footer">
+      <strong>A snapshot, not a live connection.</strong> This page is a public copy of selected book details.
+      It does not update automatically when the private library changes. Last published: <span id="footer-date"></span>.
+      No ratings, reviews, Goodreads IDs, or account details are shown.
+    </footer>
+  </main>
+  <script>
+    const shelfNames = ['Want to read', 'Currently reading', 'Read'];
+    const shelfKeys = ['to-read', 'currently-reading', 'read'];
+    const shelfClass = Object.fromEntries(shelfNames.map((name, i) => [name, shelfKeys[i]]));
+    const $ = (id) => document.getElementById(id);
+    const safeText = (tag, className, value) => {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      element.textContent = value;
+      return element;
+    };
+
+    function renderBooks(books) {
+      const query = $('search').value.trim().toLocaleLowerCase();
+      const shelf = $('shelf-filter').value;
+      const filtered = books.filter(book =>
+        (shelf === 'all' || book.shelf === shelf) &&
+        `${book.title} ${book.author}`.toLocaleLowerCase().includes(query),
+      );
+      $('result-count').textContent = `${filtered.length} of ${books.length} books`;
+      const grid = $('book-grid');
+      grid.replaceChildren();
+      if (!filtered.length) {
+        const empty = safeText('p', 'empty-state', 'No books match this search. Try another title, author, or shelf.');
+        grid.append(empty);
+        return;
+      }
+      const fragment = document.createDocumentFragment();
+      for (const book of filtered) {
+        const card = safeText('article', 'book', '');
+        card.append(safeText('span', 'book-shelf', book.shelf));
+        card.append(safeText('h3', '', book.title));
+        card.append(safeText('p', 'book-author', `by ${book.author}`));
+        if (book.genre && book.genre.toLocaleLowerCase() !== 'uncategorized') {
+          card.append(safeText('span', 'book-genre', book.genre));
+        }
+        fragment.append(card);
+      }
+      grid.append(fragment);
+    }
+
+    function renderShelfChart(books) {
+      const counts = Object.fromEntries(shelfNames.map(name => [name, 0]));
+      books.forEach(book => counts[book.shelf]++);
+      const chart = $('shelf-chart');
+      chart.replaceChildren();
+      for (const [index, name] of shelfNames.entries()) {
+        const row = document.createElement('div');
+        const head = document.createElement('div');
+        head.className = 'shelf-head';
+        head.append(safeText('span', '', name), safeText('span', 'shelf-count', `${counts[name]} / ${books.length}`));
+        const track = document.createElement('div');
+        track.className = 'track';
+        track.setAttribute('role', 'img');
+        track.setAttribute('aria-label', `${name}: ${counts[name]} books, ${books.length ? Math.round(counts[name] / books.length * 100) : 0}%`);
+        const fill = document.createElement('div');
+        fill.className = `fill${index === 1 ? ' reading' : index === 2 ? ' read' : ''}`;
+        fill.style.width = `${books.length ? counts[name] / books.length * 100 : 0}%`;
+        track.append(fill);
+        row.append(head, track);
+        chart.append(row);
+      }
+    }
+
+    function renderAuthorChart(books) {
+      const authors = new Map();
+      for (const book of books) {
+        const key = book.author.trim().toLocaleLowerCase();
+        const group = authors.get(key) ?? { name: book.author.trim(), total: 0, counts: Object.fromEntries(shelfNames.map(name => [name, 0])) };
+        group.total++;
+        group.counts[book.shelf]++;
+        authors.set(key, group);
+      }
+      const top = [...authors.values()].sort((a, b) => b.total - a.total || a.name.localeCompare(b.name)).slice(0, 8);
+      const max = Math.max(1, ...top.map(author => author.total));
+      const chart = $('author-chart');
+      chart.replaceChildren();
+      for (const author of top) {
+        const row = document.createElement('div');
+        row.className = 'author-row';
+        const name = safeText('span', 'author-name', author.name);
+        name.title = author.name;
+        const stack = document.createElement('div');
+        stack.className = 'stack';
+        stack.setAttribute('role', 'img');
+        stack.setAttribute('aria-label', `${author.name}: ${author.total} books`);
+        for (const shelfName of shelfNames) {
+          const count = author.counts[shelfName];
+          if (!count) continue;
+          const segment = document.createElement('span');
+          segment.className = shelfClass[shelfName];
+          segment.style.width = `${count / max * 100}%`;
+          segment.title = `${shelfName}: ${count}`;
+          stack.append(segment);
+        }
+        row.append(name, stack, safeText('span', 'author-total', String(author.total)));
+        chart.append(row);
+      }
+    }
+
+    function renderInterests(books) {
+      const groups = new Map();
+      for (const book of books) {
+        const name = book.genre.trim();
+        if (!name || name.toLocaleLowerCase() === 'uncategorized') continue;
+        const key = name.toLocaleLowerCase();
+        const group = groups.get(key) ?? { name, count: 0 };
+        group.count++;
+        groups.set(key, group);
+      }
+      const sorted = [...groups.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+      const section = $('interests');
+      section.replaceChildren();
+      if (!sorted.length) {
+        const card = safeText('article', 'panel', '');
+        card.append(safeText('p', 'eyebrow', 'A MAP OF MY INTERESTS'));
+        card.append(safeText('h3', '', 'Genres are still being cataloged.'));
+        card.append(safeText('p', 'empty-note', 'Genre names are not included in the Goodreads export. This snapshot does not guess them from titles.'));
+        section.append(card);
+        return;
+      }
+      const card = safeText('article', 'panel', '');
+      card.append(safeText('p', 'eyebrow', 'A MAP OF MY INTERESTS'));
+      card.append(safeText('h3', '', 'Stories by genre.'));
+      card.append(safeText('p', 'panel-subtitle', `${sorted.reduce((sum, group) => sum + group.count, 0)} categorized books`));
+      const list = document.createElement('div');
+      list.className = 'genre-list';
+      for (const group of sorted.slice(0, 8)) {
+        const item = document.createElement('div');
+        const head = document.createElement('div');
+        head.className = 'shelf-head';
+        head.append(safeText('span', '', group.name), safeText('span', 'shelf-count', String(group.count)));
+        const track = document.createElement('div');
+        track.className = 'track';
+        const fill = document.createElement('div');
+        fill.className = 'fill';
+        fill.style.width = `${group.count / sorted[0].count * 100}%`;
+        track.append(fill);
+        item.append(head, track);
+        list.append(item);
+      }
+      card.append(list);
+      section.append(card);
+    }
+
+    async function start() {
+      const response = await fetch('./books.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error('The bookshelf snapshot could not be loaded.');
+      const snapshot = await response.json();
+      if (!Array.isArray(snapshot.books) || !snapshot.books.length) throw new Error('This bookshelf snapshot is empty.');
+      const valid = snapshot.books.every(book =>
+        book && typeof book.title === 'string' && typeof book.author === 'string' &&
+        typeof book.genre === 'string' && shelfNames.includes(book.shelf),
+      );
+      if (!valid) throw new Error('This bookshelf snapshot contains an invalid entry.');
+      const books = snapshot.books;
+      const read = books.filter(book => book.shelf === 'Read').length;
+      const waiting = books.filter(book => book.shelf === 'Want to read').length;
+      const authors = new Set(books.map(book => book.author.trim().toLocaleLowerCase()));
+      const readPercent = Math.round(read / books.length * 100);
+      $('snapshot-date').textContent = `SNAPSHOT / ${snapshot.publishedOn}`;
+      $('footer-date').textContent = snapshot.publishedOn;
+      $('total-note').textContent = `${books.length} books · ${authors.size} author names`;
+      $('stats').replaceChildren(
+        ...[
+          ['Stories finished', `${readPercent}%`, `${read} of ${books.length} books · no annual target`],
+          ['Distinct authors', authors.size.toLocaleString(), 'Across every shelf'],
+          ['Possibilities ahead', waiting.toLocaleString(), 'Waiting on the Want to read shelf'],
+        ].map(([label, value, note]) => {
+          const card = safeText('article', 'stat', '');
+          card.append(safeText('span', 'stat-label', label), safeText('strong', 'stat-value', value), safeText('p', 'stat-note', note));
+          return card;
+        }),
+      );
+      renderShelfChart(books);
+      renderAuthorChart(books);
+      renderInterests(books);
+      $('search').addEventListener('input', () => renderBooks(books));
+      $('shelf-filter').addEventListener('change', () => renderBooks(books));
+      renderBooks(books);
+    }
+
+    start().catch(error => {
+      const message = safeText('p', 'empty-state', error instanceof Error ? error.message : 'The bookshelf snapshot could not be loaded.');
+      document.querySelector('main').replaceChildren(message);
+    });
+  </script>
+</body>
+</html>
