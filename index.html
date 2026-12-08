@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A little reading-room snapshot: shelves, collected authors, and stories still waiting.">
-  <meta name="theme-color" content="#f5f0e5">
+  <meta name="theme-color" content="#f3efdf">
   <title>The Reading Room — a public library snapshot</title>
   <style>
     :root {
       color-scheme: light;
-      --paper: #f5f0e5;
-      --paper-light: #fffdf7;
-      --ink: #292a23;
-      --muted: #6a6b60;
-      --rule: #cec6b4;
-      --red: #943d4c;
-      --green: #476d5c;
-      --ochre: #a07a3f;
-      --blue: #596e85;
+      --paper: #f3efdf;
+      --paper-light: #fbf8ed;
+      --ink: #171b16;
+      --muted: #566052;
+      --rule: #c4c6b5;
+      --forest: #355d43;
+      --moss: #647d55;
+      --sage: #849375;
+      --leaf: #a0aa8c;
       --serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
       --sans: "Segoe UI", Aptos, Calibri, sans-serif;
       font-family: var(--sans);
@@ -27,34 +27,34 @@
     @media (prefers-color-scheme: dark) {
       :root {
         color-scheme: dark;
-        --paper: #272722;
-        --paper-light: #33332d;
-        --ink: #f3eddf;
-        --muted: #c1bba9;
-        --rule: #5b584e;
-        --red: #d48b91;
-        --green: #9dc2ab;
-        --ochre: #d5b571;
-        --blue: #a3b8d2;
+        --paper: #171d18;
+        --paper-light: #232c24;
+        --ink: #f1eedf;
+        --muted: #b7c1af;
+        --rule: #465247;
+        --forest: #a8c4a4;
+        --moss: #8ea681;
+        --sage: #b4c29d;
+        --leaf: #d0d9bd;
       }
     }
     * { box-sizing: border-box; }
     body { margin: 0; min-height: 100vh; background: var(--paper); }
     button, input, select { font: inherit; }
     button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visible {
-      outline: 3px solid var(--ochre); outline-offset: 3px;
+      outline: 3px solid var(--sage); outline-offset: 3px;
     }
     .page { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
     .masthead { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; border-block: 1px solid var(--ink); }
     .brand { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: .18em; }
-    .brand-mark { width: 18px; height: 24px; border-inline: 3px solid var(--red); position: relative; }
-    .brand-mark::after { content: ""; position: absolute; inset: 3px 5px; border-inline: 1px solid var(--ochre); }
+    .brand-mark { width: 18px; height: 24px; border-inline: 3px solid var(--forest); position: relative; }
+    .brand-mark::after { content: ""; position: absolute; inset: 3px 5px; border-inline: 1px solid var(--sage); }
     .privacy { color: var(--muted); font: 11px/1.5 Consolas, monospace; letter-spacing: .08em; text-align: right; }
     .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 24px; padding: 54px 0 34px; }
     .eyebrow { color: var(--muted); font: 11px/1.5 Consolas, monospace; letter-spacing: .15em; text-transform: uppercase; }
     h1, h2, h3, p { margin-top: 0; }
     h1 { margin-bottom: 12px; font: 400 clamp(38px, 6vw, 66px)/1.03 var(--serif); letter-spacing: -.035em; }
-    h1 em { color: var(--red); font-weight: 400; }
+    h1 em { color: var(--forest); font-weight: 400; }
     .intro { max-width: 580px; color: var(--muted); font: 17px/1.55 var(--serif); }
     .snapshot-date { align-self: end; color: var(--muted); font: 12px/1.5 Consolas, monospace; }
     .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -73,35 +73,35 @@
     .shelf-head { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 7px; font-size: 13px; }
     .shelf-count { color: var(--muted); font-family: Consolas, monospace; }
     .track { height: 11px; background: var(--paper); border: 1px solid var(--rule); }
-    .fill { height: 100%; background: var(--red); min-width: 2px; }
-    .fill.reading { background: var(--ochre); }
-    .fill.read { background: var(--green); }
+    .fill { height: 100%; background: var(--forest); min-width: 2px; }
+    .fill.reading { background: var(--moss); }
+    .fill.read { background: var(--sage); }
     .author-list, .genre-list { display: grid; gap: 11px; }
     .author-row { display: grid; grid-template-columns: minmax(115px, 1fr) minmax(100px, 2fr) 24px; align-items: center; gap: 10px; }
     .author-name { overflow: hidden; color: var(--ink); font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
     .stack { display: flex; height: 12px; background: var(--paper); }
     .stack > span { min-width: 1px; }
-    .stack .to-read { background: var(--red); }
-    .stack .currently-reading { background: var(--ochre); }
-    .stack .read { background: var(--green); }
+    .stack .to-read { background: var(--forest); }
+    .stack .currently-reading { background: var(--moss); }
+    .stack .read { background: var(--sage); }
     .author-total { color: var(--muted); font: 12px Consolas, monospace; text-align: right; }
     .legend { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 18px; color: var(--muted); font-size: 11px; }
     .legend span { display: flex; align-items: center; gap: 6px; }
-    .swatch { width: 9px; height: 9px; background: var(--red); }
-    .swatch.reading { background: var(--ochre); }
-    .swatch.read { background: var(--green); }
+    .swatch { width: 9px; height: 9px; background: var(--forest); }
+    .swatch.reading { background: var(--moss); }
+    .swatch.read { background: var(--sage); }
     .interest { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-    .empty-note { margin: 10px 0 0; padding: 18px; border-inline-start: 3px solid var(--ochre); background: var(--paper); color: var(--muted); font: 15px/1.55 var(--serif); }
+    .empty-note { margin: 10px 0 0; padding: 18px; border-inline-start: 3px solid var(--sage); background: var(--paper); color: var(--muted); font: 15px/1.55 var(--serif); }
     .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 42px 0 16px; padding: 16px 0; border-block: 1px solid var(--rule); }
     .toolbar input, .toolbar select { min-height: 40px; padding: 8px 11px; border: 1px solid var(--rule); border-radius: 0; background: var(--paper-light); color: var(--ink); }
     .toolbar input { flex: 1 1 240px; }
     .toolbar select { flex: 0 1 190px; }
     .result-count { margin-left: auto; color: var(--muted); font: 12px Consolas, monospace; }
     .book-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-    .book { min-width: 0; display: flex; flex-direction: column; min-height: 175px; padding: 15px; border: 1px solid var(--rule); border-top: 3px solid var(--red); background: var(--paper-light); }
-    .book:nth-child(4n + 2) { border-top-color: var(--ochre); }
-    .book:nth-child(4n + 3) { border-top-color: var(--green); }
-    .book:nth-child(4n + 4) { border-top-color: var(--blue); }
+    .book { min-width: 0; display: flex; flex-direction: column; min-height: 175px; padding: 15px; border: 1px solid var(--rule); border-top: 3px solid var(--forest); background: var(--paper-light); }
+    .book:nth-child(4n + 2) { border-top-color: var(--moss); }
+    .book:nth-child(4n + 3) { border-top-color: var(--sage); }
+    .book:nth-child(4n + 4) { border-top-color: var(--leaf); }
     .book-shelf { color: var(--muted); font: 10px/1.4 Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
     .book h3 { margin: 20px 0 7px; font: 400 20px/1.15 var(--serif); overflow-wrap: anywhere; }
     .book-author { margin: 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
